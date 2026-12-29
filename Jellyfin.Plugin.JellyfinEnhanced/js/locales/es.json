@@ -928,8 +928,6 @@
     "panel_media_tags_tab_badges": "Insignias de estado",
     "panel_media_tags_tab_rules": "Reglas y bloqueos",
     "panel_media_tags_tab_server_name": "{name} (solo administrador)",
-    "panel_media_tags_moved": "Etiquetas multimedia ahora tiene su propia sección",
-    "panel_media_tags_moved_desc": "Los diseños, grupos de etiquetas, insignias de estado, reglas y colores ahora están en Etiquetas multimedia.",
     "panel_media_tags_open_named": "Abrir {name} en la página de configuración",
     "panel_media_tags_layout_desc": "Tu aspecto predeterminado. Lo que haya en Reglas y bloqueos tiene prioridad.",
     "panel_media_tags_switches_title": "Interruptores rápidos",
@@ -1043,7 +1041,6 @@
     "tag_item_editor_hidden_groups_hint": "Estos grupos permanecen ocultos hasta que los actives en Etiquetas multimedia → Grupos. Se conserva su lugar aquí.",
     "tag_item_editor_groups_hint": "Elige qué grupos muestra este elemento y dónde. Los grupos que desactivaste en Etiquetas multimedia aparecen en Ocultos.",
     "tag_item_editor_groups_hint_server": "Estos interruptores colocan los grupos en el aspecto que recibe todo el mundo. Los usuarios aún pueden ocultar grupos en sus propios ajustes.",
-    "panel_media_tags_autosave": "Los cambios se guardan automáticamente",
     "panel_media_tags_browse_presets": "Explorar preajustes",
     "panel_media_tags_choose_badges": "Elige qué insignias mostrar",
     "panel_media_tags_preview_why": "Cómo se eligen los aspectos",
@@ -1820,5 +1817,6 @@
     "panel_settings_ui_request_updates": "Mostrar actualizaciones de solicitudes",
     "panel_settings_ui_request_updates_desc": "Muestra cuántas de tus solicitudes se aprobaron, rechazaron o quedaron disponibles en la pestaña Solicitudes, hasta que la abras.",
     "requests_updates_badge_label": "{count} actualizaciones de solicitudes",
-    "requests_updates_badge_label_one": "{count} actualización de solicitud"
+    "requests_updates_badge_label_one": "{count} actualización de solicitud",
+    "shortcut_TurnSubtitlesOff": "Turn Subtitles Off"
 }

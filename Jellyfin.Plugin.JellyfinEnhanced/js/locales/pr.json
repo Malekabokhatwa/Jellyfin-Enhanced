@@ -928,8 +928,6 @@
     "panel_media_tags_tab_badges": "Status pennants",
     "panel_media_tags_tab_rules": "Rules & locks, arr",
     "panel_media_tags_tab_server_name": "{name} (cap'n only)",
-    "panel_media_tags_moved": "Media Tags shifted to its own section",
-    "panel_media_tags_moved_desc": "Layouts, tag crews, status badges, rules an' paints now live under Media Tags.",
     "panel_media_tags_open_named": "Open {name} on th' configuration page",
     "panel_media_tags_layout_desc": "Yer standard look. Anything in Rules & locks wins over it.",
     "panel_media_tags_switches_title": "Swift switches",
@@ -1043,7 +1041,6 @@
     "tag_item_editor_hidden_groups_hint": "These crews stay stowed until ye turn them on in Media Tags → Crews. Their place here be kept.",
     "tag_item_editor_groups_hint": "Pick which crews this booty hoists an' where. Crews ye turned off in Media Tags be listed under Stowed.",
     "tag_item_editor_groups_hint_server": "These switches place crews in th' look all hands gets. Sailors can still stow crews in their own settin's.",
-    "panel_media_tags_autosave": "Alterations stash automatically",
     "panel_media_tags_browse_presets": "Browse th' presets, arr",
     "panel_media_tags_choose_badges": "Pick which badges hoist",
     "panel_media_tags_preview_why": "How looks be picked",
@@ -1820,5 +1817,6 @@
     "panel_settings_ui_request_updates": "Show Yer Request Updates",
     "panel_settings_ui_request_updates_desc": "Show how many o' yer requests were approved, declined or became available on the Requests tab, till ye open it, arr.",
     "requests_updates_badge_label": "{count} request updates, arr",
-    "requests_updates_badge_label_one": "{count} request update, arr"
+    "requests_updates_badge_label_one": "{count} request update, arr",
+    "shortcut_TurnSubtitlesOff": "Turn Subtitles Off"
 }

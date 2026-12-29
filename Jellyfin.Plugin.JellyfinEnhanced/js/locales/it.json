@@ -928,8 +928,6 @@
     "panel_media_tags_tab_badges": "Badge di stato",
     "panel_media_tags_tab_rules": "Regole e blocchi",
     "panel_media_tags_tab_server_name": "{name} (solo admin)",
-    "panel_media_tags_moved": "I Tag multimediali hanno una sezione tutta loro",
-    "panel_media_tags_moved_desc": "Layout, gruppi di tag, badge di stato, regole e colori ora si trovano in Tag multimediali.",
     "panel_media_tags_open_named": "Apri {name} nella pagina di configurazione",
     "panel_media_tags_layout_desc": "Il tuo aspetto predefinito. Tutto ciò che è in Regole e blocchi ha la precedenza.",
     "panel_media_tags_switches_title": "Interruttori rapidi",
@@ -1043,7 +1041,6 @@
     "tag_item_editor_hidden_groups_hint": "Questi gruppi restano nascosti finché non li attivi in Tag multimediali → Gruppi. La loro posizione qui viene conservata.",
     "tag_item_editor_groups_hint": "Scegli quali gruppi mostra questo elemento e dove. I gruppi disattivati in Tag multimediali sono elencati sotto Nascosti.",
     "tag_item_editor_groups_hint_server": "Questi interruttori collocano i gruppi nell'aspetto che ottengono tutti. Gli utenti possono comunque nascondere i gruppi nelle proprie impostazioni.",
-    "panel_media_tags_autosave": "Le modifiche vengono salvate automaticamente",
     "panel_media_tags_browse_presets": "Sfoglia i preset",
     "panel_media_tags_choose_badges": "Scegli quali badge mostrare",
     "panel_media_tags_preview_why": "Come vengono scelti gli aspetti",
@@ -1820,5 +1817,6 @@
     "panel_settings_ui_request_updates": "Mostra aggiornamenti richieste",
     "panel_settings_ui_request_updates_desc": "Mostra quante delle tue richieste sono state approvate, rifiutate o sono diventate disponibili nella scheda Richieste, finché non la apri.",
     "requests_updates_badge_label": "{count} aggiornamenti richieste",
-    "requests_updates_badge_label_one": "{count} aggiornamento richiesta"
+    "requests_updates_badge_label_one": "{count} aggiornamento richiesta",
+    "shortcut_TurnSubtitlesOff": "Turn Subtitles Off"
 }

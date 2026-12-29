@@ -928,8 +928,6 @@
     "panel_media_tags_tab_badges": "Status-Badges",
     "panel_media_tags_tab_rules": "Regle & Sperre",
     "panel_media_tags_tab_server_name": "{name} (nume Admin)",
-    "panel_media_tags_moved": "Media Tags isch i en eigeni Sektion zoge",
-    "panel_media_tags_moved_desc": "Layouts, Tag-Gruppe, Status-Badges, Regle und Farbe sind jetzt unter Media Tags.",
     "panel_media_tags_open_named": "{name} uf de Konfigurationssiite öffne",
     "panel_media_tags_layout_desc": "Dis Standard-Ussehe. Alles under Regle & Sperre gwünnt dergägä.",
     "panel_media_tags_switches_title": "Schnällschalter",
@@ -1043,7 +1041,6 @@
     "tag_item_editor_hidden_groups_hint": "Die Gruppe bliibed usblendet, bis du si under Media Tags → Gruppe aaschaltisch. Ihre Platz da bliibt erhalte.",
     "tag_item_editor_groups_hint": "Wähl, welli Gruppe das Elemänt zeigt und wo. Gruppe, wo du i Media Tags usgschaltet häsch, sind under Usblendet ufgfüehrt.",
     "tag_item_editor_groups_hint_server": "Mit dene Schalter platzierisch d'Gruppe im Look, wo alli becömed. Benutzer chönd Gruppe wiiterhin i ihrne eigene Iistellige usblende.",
-    "panel_media_tags_autosave": "Änderige werded automatisch gspeicheret",
     "panel_media_tags_browse_presets": "Voreistellige durchstöbere",
     "panel_media_tags_choose_badges": "Wähl, welli Badges zeigt werded",
     "panel_media_tags_preview_why": "Wie Looks gwählt werded",
@@ -1820,5 +1817,6 @@
     "panel_settings_ui_request_updates": "Aafrag-Updates zeige",
     "panel_settings_ui_request_updates_desc": "Zeig, wie vili vo dine Aafroge gnehmigt, abglehnt oder verfüegbar worde sind, uf em Reiter Aafroge, bis du en öffnisch.",
     "requests_updates_badge_label": "{count} Aafrag-Updates",
-    "requests_updates_badge_label_one": "{count} Aafrag-Update"
+    "requests_updates_badge_label_one": "{count} Aafrag-Update",
+    "shortcut_TurnSubtitlesOff": "Turn Subtitles Off"
 }

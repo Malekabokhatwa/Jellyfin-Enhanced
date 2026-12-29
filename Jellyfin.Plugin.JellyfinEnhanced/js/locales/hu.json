@@ -928,8 +928,6 @@
     "panel_media_tags_tab_badges": "Állapotjelvények",
     "panel_media_tags_tab_rules": "Szabályok és zárolások",
     "panel_media_tags_tab_server_name": "{name} (csak rendszergazdáknak)",
-    "panel_media_tags_moved": "A Média címkék saját szekciót kaptak",
-    "panel_media_tags_moved_desc": "Az elrendezések, címkecsoportok, állapotjelvények, szabályok és színek mostantól a Média címkék alatt találhatók.",
     "panel_media_tags_open_named": "{name} megnyitása a konfigurációs oldalon",
     "panel_media_tags_layout_desc": "Az alapértelmezett megjelenésed. A Szabályok és zárolások mindent felülírnak.",
     "panel_media_tags_switches_title": "Gyorskapcsolók",
@@ -1043,7 +1041,6 @@
     "tag_item_editor_hidden_groups_hint": "Ezek a csoportok rejtve maradnak, amíg be nem kapcsolod őket a Média címkék → Csoportok alatt. A helyük itt megmarad.",
     "tag_item_editor_groups_hint": "Válaszd ki, mely csoportokat mutassa ez az elem, és hol. A Média címkékben kikapcsolt csoportok az Elrejtve alatt szerepelnek.",
     "tag_item_editor_groups_hint_server": "Ezek a kapcsolók a mindenki által kapott megjelenésben helyezik el a csoportokat. A felhasználók a saját beállításaikban továbbra is elrejthetik a csoportokat.",
-    "panel_media_tags_autosave": "A módosítások automatikusan mentődnek",
     "panel_media_tags_browse_presets": "Előbeállítások böngészése",
     "panel_media_tags_choose_badges": "Válaszd ki, mely jelvények jelenjenek meg",
     "panel_media_tags_preview_why": "Hogyan választódnak ki a megjelenések",
@@ -1820,5 +1817,6 @@
     "panel_settings_ui_request_updates": "Kérésfrissítések megjelenítése",
     "panel_settings_ui_request_updates_desc": "Megjeleníti, hány kérése lett jóváhagyva, elutasítva vagy elérhetővé a Kérések fülön, amíg meg nem nyitja.",
     "requests_updates_badge_label": "{count} kérésfrissítés",
-    "requests_updates_badge_label_one": "{count} kérésfrissítés"
+    "requests_updates_badge_label_one": "{count} kérésfrissítés",
+    "shortcut_TurnSubtitlesOff": "Turn Subtitles Off"
 }

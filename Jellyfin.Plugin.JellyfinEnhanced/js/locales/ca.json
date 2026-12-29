@@ -753,7 +753,7 @@
     "language_tags_partial_tooltip": "no en tots els episodis",
     "panel_settings_ui_native_poster_tags_desc": "Dibuixa les teves etiquetes als pòsters per a aplicacions natives com Android TV que no les poden mostrar d'una altra manera, amb les etiquetes triades, les insígnies d'estat, la disposició Cantonades o Bandes i l'ordre dels grups. Llegenda, Resum i Mínim fan servir Cantonades. Els clients web mantenen les superposicions habituals. Torna a obrir la biblioteca o reinicia l'aplicació de la TV per veure un canvi.",
     "toast_native_poster_tags_saved": "{{icon:tag}} S'ha desat la preferència dels pòsters natius. Torna a obrir la biblioteca o reinicia l'aplicació del televisor per actualitzar-ne els pòsters.",
-    "panel_settings_ui_native_poster_tags": "Mostrar les etiquetes als clients natius (experimental)",
+    "panel_settings_ui_native_poster_tags": "Mostrar les etiquetes als clients natius",
     "catchup_title": "Posa't al dia",
     "catchup_tab_movies": "Pel·lícules",
     "catchup_tab_shows": "Sèries",
@@ -928,8 +928,6 @@
     "panel_media_tags_tab_badges": "Insígnies d'estat",
     "panel_media_tags_tab_rules": "Regles i bloquejos",
     "panel_media_tags_tab_server_name": "{name} (només administrador)",
-    "panel_media_tags_moved": "Les etiquetes de contingut s'han mogut a la seva pròpia secció",
-    "panel_media_tags_moved_desc": "Les disposicions, els grups d'etiquetes, les insígnies d'estat, les regles i els colors ara són a Etiquetes de contingut.",
     "panel_media_tags_open_named": "Obre {name} a la pàgina de configuració",
     "panel_media_tags_layout_desc": "El teu aspecte per defecte. Tot el que hi ha a Regles i bloquejos preval sobre aquest.",
     "panel_media_tags_switches_title": "Interruptors ràpids",
@@ -1043,7 +1041,6 @@
     "tag_item_editor_hidden_groups_hint": "Aquests grups continuen amagats fins que els activis a Etiquetes de contingut → Grups. La seva posició aquí es conserva.",
     "tag_item_editor_groups_hint": "Tria quins grups mostra aquest element i on. Els grups que has desactivat a Etiquetes de contingut apareixen a Amagats.",
     "tag_item_editor_groups_hint_server": "Aquests interruptors situen els grups a l'aspecte que té tothom. Els usuaris encara poden amagar grups a la seva configuració.",
-    "panel_media_tags_autosave": "Els canvis es desen automàticament",
     "panel_media_tags_browse_presets": "Explora els ajustos predefinits",
     "panel_media_tags_choose_badges": "Tria quines insígnies es mostren",
     "panel_media_tags_preview_why": "Com es trien els aspectes",
@@ -1820,5 +1817,6 @@
     "panel_settings_ui_request_updates": "Mostra les actualitzacions de sol·licituds",
     "panel_settings_ui_request_updates_desc": "Mostra quantes de les teves sol·licituds s'han aprovat, rebutjat o han quedat disponibles a la pestanya Sol·licituds, fins que l'obris.",
     "requests_updates_badge_label": "{count} actualitzacions de sol·licituds",
-    "requests_updates_badge_label_one": "{count} actualització de sol·licitud"
+    "requests_updates_badge_label_one": "{count} actualització de sol·licitud",
+    "shortcut_TurnSubtitlesOff": "Desactivar els subtítols"
 }

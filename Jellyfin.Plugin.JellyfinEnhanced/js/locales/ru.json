@@ -928,8 +928,6 @@
     "panel_media_tags_tab_badges": "Значки статуса",
     "panel_media_tags_tab_rules": "Правила и блокировки",
     "panel_media_tags_tab_server_name": "{name} (только для админов)",
-    "panel_media_tags_moved": "Медиатеги перенесены в отдельный раздел",
-    "panel_media_tags_moved_desc": "Макеты, группы тегов, значки статуса, правила и цвета теперь находятся в разделе «Медиатеги».",
     "panel_media_tags_open_named": "Открыть {name} на странице конфигурации",
     "panel_media_tags_layout_desc": "Ваш вид по умолчанию. Всё из раздела «Правила и блокировки» имеет над ним приоритет.",
     "panel_media_tags_switches_title": "Быстрые переключатели",
@@ -1043,7 +1041,6 @@
     "tag_item_editor_hidden_groups_hint": "Эти группы остаются скрытыми, пока вы не включите их в разделе «Медиатеги» → «Группы». Их место здесь сохраняется.",
     "tag_item_editor_groups_hint": "Выберите, какие группы показывает этот элемент и где. Группы, выключенные вами в Медиатегах, перечислены в разделе «Скрыто».",
     "tag_item_editor_groups_hint_server": "Эти переключатели размещают группы в виде, который получают все. Пользователи по-прежнему могут скрывать группы в своих настройках.",
-    "panel_media_tags_autosave": "Изменения сохраняются автоматически",
     "panel_media_tags_browse_presets": "Обзор пресетов",
     "panel_media_tags_choose_badges": "Выберите, какие значки показывать",
     "panel_media_tags_preview_why": "Как выбираются виды",
@@ -1820,5 +1817,6 @@
     "panel_settings_ui_request_updates": "Показывать обновления запросов",
     "panel_settings_ui_request_updates_desc": "Показывать, сколько ваших запросов одобрено, отклонено или стало доступно на вкладке «Запросы», пока вы её не откроете.",
     "requests_updates_badge_label": "Обновления запросов: {count}",
-    "requests_updates_badge_label_one": "Обновление запроса: {count}"
+    "requests_updates_badge_label_one": "Обновление запроса: {count}",
+    "shortcut_TurnSubtitlesOff": "Turn Subtitles Off"
 }

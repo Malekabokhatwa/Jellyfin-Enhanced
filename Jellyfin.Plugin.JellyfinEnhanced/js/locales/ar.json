@@ -928,8 +928,6 @@
     "panel_media_tags_tab_badges": "شارات الحالة",
     "panel_media_tags_tab_rules": "القواعد والأقفال",
     "panel_media_tags_tab_server_name": "{name} (للمسؤول فقط)",
-    "panel_media_tags_moved": "انتقلت إشارات الوسائط إلى قسمها الخاص",
-    "panel_media_tags_moved_desc": "التخطيطات ومجموعات الإشارات وشارات الحالة والقواعد والألوان موجودة الآن ضمن إشارات الوسائط.",
     "panel_media_tags_open_named": "فتح {name} في صفحة الإعدادات",
     "panel_media_tags_layout_desc": "مظهرك الافتراضي. أي شيء في القواعد والأقفال له الأولوية عليه.",
     "panel_media_tags_switches_title": "مفاتيح سريعة",
@@ -1043,7 +1041,6 @@
     "tag_item_editor_hidden_groups_hint": "تبقى هذه المجموعات مخفية حتى تفعّلها من إشارات الوسائط ← المجموعات. يُحتفظ بمكانها هنا.",
     "tag_item_editor_groups_hint": "اختر المجموعات التي يعرضها هذا العنصر ومكانها. المجموعات التي أوقفتها في إشارات الوسائط مدرجة ضمن المخفية.",
     "tag_item_editor_groups_hint_server": "تضع هذه المفاتيح المجموعات في المظهر الذي يحصل عليه الجميع. ما زال بإمكان المستخدمين إخفاء المجموعات في إعداداتهم.",
-    "panel_media_tags_autosave": "تُحفظ التغييرات تلقائيًا",
     "panel_media_tags_browse_presets": "استعراض الإعدادات المسبقة",
     "panel_media_tags_choose_badges": "اختر الشارات المعروضة",
     "panel_media_tags_preview_why": "كيف تُختار المظاهر",
@@ -1820,5 +1817,6 @@
     "panel_settings_ui_request_updates": "عرض تحديثات الطلبات",
     "panel_settings_ui_request_updates_desc": "عرض عدد طلباتك التي تمت الموافقة عليها أو رفضها أو أصبحت متاحة في تبويب الطلبات، إلى أن تفتحه.",
     "requests_updates_badge_label": "{count} تحديثات للطلبات",
-    "requests_updates_badge_label_one": "{count} تحديث للطلب"
+    "requests_updates_badge_label_one": "{count} تحديث للطلب",
+    "shortcut_TurnSubtitlesOff": "Turn Subtitles Off"
 }

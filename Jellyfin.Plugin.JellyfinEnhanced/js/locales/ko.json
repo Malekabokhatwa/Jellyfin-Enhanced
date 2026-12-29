@@ -928,8 +928,6 @@
     "panel_media_tags_tab_badges": "상태 배지",
     "panel_media_tags_tab_rules": "규칙 및 잠금",
     "panel_media_tags_tab_server_name": "{name} (관리자 전용)",
-    "panel_media_tags_moved": "미디어 태그가 별도 섹션으로 이동했습니다",
-    "panel_media_tags_moved_desc": "레이아웃, 태그 그룹, 상태 배지, 규칙, 색상은 이제 미디어 태그에서 설정합니다.",
     "panel_media_tags_open_named": "구성 페이지에서 {name} 열기",
     "panel_media_tags_layout_desc": "기본 스타일입니다. 규칙 및 잠금의 설정이 이보다 우선합니다.",
     "panel_media_tags_switches_title": "빠른 스위치",
@@ -1043,7 +1041,6 @@
     "tag_item_editor_hidden_groups_hint": "이 그룹들은 미디어 태그 → 그룹에서 켜기 전까지 숨겨져 있습니다. 여기서의 위치는 유지됩니다.",
     "tag_item_editor_groups_hint": "이 항목에 표시할 그룹과 위치를 선택하세요. 미디어 태그에서 끈 그룹은 숨김 아래에 표시됩니다.",
     "tag_item_editor_groups_hint_server": "이 스위치는 모든 사용자에게 적용되는 스타일의 그룹 배치를 정합니다. 사용자는 개인 설정에서 그룹을 숨길 수 있습니다.",
-    "panel_media_tags_autosave": "변경 사항은 자동으로 저장됩니다",
     "panel_media_tags_browse_presets": "프리셋 둘러보기",
     "panel_media_tags_choose_badges": "표시할 배지 선택",
     "panel_media_tags_preview_why": "스타일이 선택되는 방식",
@@ -1820,5 +1817,6 @@
     "panel_settings_ui_request_updates": "요청 업데이트 표시",
     "panel_settings_ui_request_updates_desc": "요청 탭을 열기 전까지, 내 요청 중 승인되거나 거부되거나 이용 가능해진 요청 수를 표시합니다.",
     "requests_updates_badge_label": "요청 업데이트 {count}건",
-    "requests_updates_badge_label_one": "요청 업데이트 {count}건"
+    "requests_updates_badge_label_one": "요청 업데이트 {count}건",
+    "shortcut_TurnSubtitlesOff": "Turn Subtitles Off"
 }

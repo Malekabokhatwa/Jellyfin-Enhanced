@@ -928,8 +928,6 @@
     "panel_media_tags_tab_badges": "Selos de status",
     "panel_media_tags_tab_rules": "Regras e bloqueios",
     "panel_media_tags_tab_server_name": "{name} (somente admin)",
-    "panel_media_tags_moved": "Media Tags agora tem sua própria seção",
-    "panel_media_tags_moved_desc": "Layouts, grupos de tags, selos de status, regras e cores agora ficam em Media Tags.",
     "panel_media_tags_open_named": "Abrir {name} na página de configuração",
     "panel_media_tags_layout_desc": "Seu visual padrão. Qualquer coisa em Regras e bloqueios tem prioridade sobre ele.",
     "panel_media_tags_switches_title": "Atalhos rápidos",
@@ -1043,7 +1041,6 @@
     "tag_item_editor_hidden_groups_hint": "Estes grupos permanecem ocultos até você ativá-los em Media Tags → Grupos. A posição deles aqui é mantida.",
     "tag_item_editor_groups_hint": "Escolha quais grupos este item mostra e onde. Os grupos que você desativou em Media Tags aparecem em Ocultos.",
     "tag_item_editor_groups_hint_server": "Estes interruptores posicionam os grupos no visual que todos recebem. Os usuários ainda podem ocultar grupos nas próprias configurações.",
-    "panel_media_tags_autosave": "As alterações são salvas automaticamente",
     "panel_media_tags_browse_presets": "Explorar predefinições",
     "panel_media_tags_choose_badges": "Escolha quais selos mostrar",
     "panel_media_tags_preview_why": "Como os visuais são escolhidos",
@@ -1820,5 +1817,6 @@
     "panel_settings_ui_request_updates": "Mostrar atualizações de solicitações",
     "panel_settings_ui_request_updates_desc": "Mostra quantas das suas solicitações foram aprovadas, recusadas ou ficaram disponíveis na aba Solicitações, até você abri-la.",
     "requests_updates_badge_label": "{count} atualizações de solicitações",
-    "requests_updates_badge_label_one": "{count} atualização de solicitação"
+    "requests_updates_badge_label_one": "{count} atualização de solicitação",
+    "shortcut_TurnSubtitlesOff": "Turn Subtitles Off"
 }

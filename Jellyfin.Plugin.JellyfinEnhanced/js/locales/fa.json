@@ -928,8 +928,6 @@
     "panel_media_tags_tab_badges": "نشان‌های وضعیت",
     "panel_media_tags_tab_rules": "قوانین و قفل‌ها",
     "panel_media_tags_tab_server_name": "{name} (فقط مدیر)",
-    "panel_media_tags_moved": "برچسب‌های رسانه به بخش جداگانه خود منتقل شد",
-    "panel_media_tags_moved_desc": "چیدمان‌ها، گروه‌های برچسب، نشان‌های وضعیت، قوانین و رنگ‌ها اکنون در برچسب‌های رسانه قرار دارند.",
     "panel_media_tags_open_named": "باز کردن {name} در صفحه پیکربندی",
     "panel_media_tags_layout_desc": "ظاهر پیش‌فرض شما. هر چیزی در قوانین و قفل‌ها بر آن اولویت دارد.",
     "panel_media_tags_switches_title": "کلیدهای سریع",
@@ -1043,7 +1041,6 @@
     "tag_item_editor_hidden_groups_hint": "این گروه‌ها تا زمانی که آن‌ها را در برچسب‌های رسانه → گروه‌ها روشن نکنید پنهان می‌مانند. جایگاه آن‌ها اینجا حفظ می‌شود.",
     "tag_item_editor_groups_hint": "انتخاب کنید این آیتم کدام گروه‌ها را و در کجا نمایش دهد. گروه‌هایی که در برچسب‌های رسانه خاموش کرده‌اید در بخش پنهان فهرست می‌شوند.",
     "tag_item_editor_groups_hint_server": "این کلیدها گروه‌ها را در ظاهری که همه می‌گیرند قرار می‌دهند. کاربران همچنان می‌توانند گروه‌ها را در تنظیمات خود پنهان کنند.",
-    "panel_media_tags_autosave": "تغییرات به‌طور خودکار ذخیره می‌شوند",
     "panel_media_tags_browse_presets": "مرور پیش‌تنظیم‌ها",
     "panel_media_tags_choose_badges": "انتخاب نشان‌های نمایشی",
     "panel_media_tags_preview_why": "نحوه انتخاب ظاهرها",
@@ -1820,5 +1817,6 @@
     "panel_settings_ui_request_updates": "نمایش به‌روزرسانی‌های درخواست",
     "panel_settings_ui_request_updates_desc": "نمایش تعداد درخواست‌های تأییدشده، ردشده یا آمادهٔ دسترسی در برگهٔ درخواست‌ها، تا زمانی که آن را باز کنید.",
     "requests_updates_badge_label": "{count} به‌روزرسانی درخواست",
-    "requests_updates_badge_label_one": "{count} به‌روزرسانی درخواست"
+    "requests_updates_badge_label_one": "{count} به‌روزرسانی درخواست",
+    "shortcut_TurnSubtitlesOff": "Turn Subtitles Off"
 }

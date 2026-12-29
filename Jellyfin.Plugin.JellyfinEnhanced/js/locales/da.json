@@ -753,7 +753,7 @@
     "language_tags_partial_tooltip": "ikke på alle episoder",
     "panel_settings_ui_native_poster_tags_desc": "Tegn dine tags ind i plakatbillederne til native apps som Android TV, der ellers ikke kan vise dem, ud fra dine tagvalg, Statusemblemer, layoutet Hjørner eller Bånd og gruppernes rækkefølge. Billedtekst, Resumé og Minimal bruger Hjørner. Webklienter beholder de sædvanlige overlays. Åbn biblioteket igen eller genstart tv-appen for at se en ændring.",
     "toast_native_poster_tags_saved": "{{icon:tag}} Indstillingen for native plakater er gemt. Åbn biblioteket igen, eller genstart din tv-app for at opdatere dens plakater.",
-    "panel_settings_ui_native_poster_tags": "Vis tags i native klienter (eksperimentel)",
+    "panel_settings_ui_native_poster_tags": "Vis tags i native klienter",
     "catchup_title": "Indhent",
     "catchup_tab_movies": "Film",
     "catchup_tab_shows": "Serier",
@@ -928,8 +928,6 @@
     "panel_media_tags_tab_badges": "Statusemblemer",
     "panel_media_tags_tab_rules": "Regler og låse",
     "panel_media_tags_tab_server_name": "{name} (kun admin)",
-    "panel_media_tags_moved": "Medie-tags er flyttet til en egen sektion",
-    "panel_media_tags_moved_desc": "Layouts, taggrupper, statusemblemer, regler og farver findes nu under Medie-tags.",
     "panel_media_tags_open_named": "Åbn {name} på konfigurationssiden",
     "panel_media_tags_layout_desc": "Dit standardudseende. Alt under Regler og låse går forud for det.",
     "panel_media_tags_switches_title": "Hurtige kontakter",
@@ -1043,7 +1041,6 @@
     "tag_item_editor_hidden_groups_hint": "Disse grupper forbliver skjulte, indtil du slår dem til under Medie-tags → Grupper. Deres plads her bevares.",
     "tag_item_editor_groups_hint": "Vælg, hvilke grupper dette element viser, og hvor. Grupper, du har slået fra under Medie-tags, står under Skjult.",
     "tag_item_editor_groups_hint_server": "Disse kontakter placerer grupper i det udseende, alle får. Brugere kan stadig skjule grupper i deres egne indstillinger.",
-    "panel_media_tags_autosave": "Ændringer gemmes automatisk",
     "panel_media_tags_browse_presets": "Gennemse forudindstillinger",
     "panel_media_tags_choose_badges": "Vælg, hvilke emblemer der vises",
     "panel_media_tags_preview_why": "Sådan vælges udseender",
@@ -1781,7 +1778,7 @@
     "common_show_less": "Vis mindre",
     "activity_all_users": "Alle brugere",
     "activity_direct_stream": "Direkte stream",
-    "activity_direct_play": "Direct Play",
+    "activity_direct_play": "Direkte afspilning",
     "leavingsoon_held_title": "Tilbageholdt ({count})",
     "leavingsoon_held_blocked": "Blokeret",
     "leavingsoon_held_failed": "Mislykkedes",
@@ -1820,5 +1817,6 @@
     "panel_settings_ui_request_updates": "Vis opdateringer af anmodninger",
     "panel_settings_ui_request_updates_desc": "Vis hvor mange af dine anmodninger der er godkendt, afvist eller blevet tilgængelige på fanen Anmodninger, indtil du åbner den.",
     "requests_updates_badge_label": "{count} opdateringer af anmodninger",
-    "requests_updates_badge_label_one": "{count} opdatering af anmodning"
+    "requests_updates_badge_label_one": "{count} opdatering af anmodning",
+    "shortcut_TurnSubtitlesOff": "Slå undertekster fra"
 }

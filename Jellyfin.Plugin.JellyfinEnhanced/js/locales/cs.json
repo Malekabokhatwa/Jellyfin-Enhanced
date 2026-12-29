@@ -928,8 +928,6 @@
     "panel_media_tags_tab_badges": "Odznaky stavu",
     "panel_media_tags_tab_rules": "Pravidla a zámky",
     "panel_media_tags_tab_server_name": "{name} (jen pro správce)",
-    "panel_media_tags_moved": "Štítky médií přesunuty do vlastní sekce",
-    "panel_media_tags_moved_desc": "Rozvržení, skupiny štítků, odznaky stavu, pravidla a barvy jsou nyní v sekci Štítky médií.",
     "panel_media_tags_open_named": "Otevřít {name} na konfigurační stránce",
     "panel_media_tags_layout_desc": "Váš výchozí vzhled. Vše v Pravidlech a zámcích má přednost.",
     "panel_media_tags_switches_title": "Rychlé přepínače",
@@ -1043,7 +1041,6 @@
     "tag_item_editor_hidden_groups_hint": "Tyto skupiny zůstanou skryté, dokud je nezapnete v Štítcích médií → Skupiny. Jejich umístění zde zůstává zachováno.",
     "tag_item_editor_groups_hint": "Vyberte, které skupiny tato položka zobrazuje a kde. Skupiny, které jste vypnuli ve Štítcích médií, jsou uvedeny v části Skryto.",
     "tag_item_editor_groups_hint_server": "Tyto přepínače umisťují skupiny do vzhledu, který dostane každý. Uživatelé mohou skupiny stále skrýt ve svém nastavení.",
-    "panel_media_tags_autosave": "Změny se ukládají automaticky",
     "panel_media_tags_browse_presets": "Procházet předvolby",
     "panel_media_tags_choose_badges": "Vyberte, které odznaky se zobrazí",
     "panel_media_tags_preview_why": "Jak se vzhledy vybírají",
@@ -1820,5 +1817,6 @@
     "panel_settings_ui_request_updates": "Zobrazit aktualizace žádostí",
     "panel_settings_ui_request_updates_desc": "Zobrazí, kolik vašich žádostí bylo schváleno, zamítnuto nebo se stalo dostupnými na kartě Žádosti, dokud ji neotevřete.",
     "requests_updates_badge_label": "{count} aktualizací žádostí",
-    "requests_updates_badge_label_one": "{count} aktualizace žádosti"
+    "requests_updates_badge_label_one": "{count} aktualizace žádosti",
+    "shortcut_TurnSubtitlesOff": "Turn Subtitles Off"
 }

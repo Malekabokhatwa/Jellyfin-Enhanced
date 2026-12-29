@@ -928,8 +928,6 @@
     "panel_media_tags_tab_badges": "സ്റ്റാറ്റസ് ബാഡ്ജുകൾ",
     "panel_media_tags_tab_rules": "നിയമങ്ങളും ലോക്കുകളും",
     "panel_media_tags_tab_server_name": "{name} (അഡ്മിൻ മാത്രം)",
-    "panel_media_tags_moved": "മീഡിയ ടാഗുകൾ സ്വന്തം വിഭാഗത്തിലേക്ക് മാറ്റി",
-    "panel_media_tags_moved_desc": "ലേഔട്ടുകൾ, ടാഗ് ഗ്രൂപ്പുകൾ, സ്റ്റാറ്റസ് ബാഡ്ജുകൾ, നിയമങ്ങൾ, നിറങ്ങൾ എന്നിവ ഇപ്പോൾ മീഡിയ ടാഗുകളിലാണ്.",
     "panel_media_tags_open_named": "കോൺഫിഗറേഷൻ പേജിൽ {name} തുറക്കുക",
     "panel_media_tags_layout_desc": "നിങ്ങളുടെ ഡിഫോൾട്ട് ലുക്ക്. നിയമങ്ങളും ലോക്കുകളും ഇതിനേക്കാൾ മുൻഗണന നേടുന്നു.",
     "panel_media_tags_switches_title": "ക്വിക്ക് സ്വിച്ചുകൾ",
@@ -1043,7 +1041,6 @@
     "tag_item_editor_hidden_groups_hint": "മീഡിയ ടാഗുകൾ → ഗ്രൂപ്പുകളിൽ ഓണാക്കുന്നത് വരെ ഈ ഗ്രൂപ്പുകൾ മറഞ്ഞിരിക്കും. ഇവിടെ അവയുടെ സ്ഥാനം സൂക്ഷിച്ചിരിക്കുന്നു.",
     "tag_item_editor_groups_hint": "ഈ ഐറ്റം ഏതെല്ലാം ഗ്രൂപ്പുകൾ കാണിക്കണം, എവിടെ എന്നിവ തിരഞ്ഞെടുക്കുക. മീഡിയ ടാഗുകളിൽ നിങ്ങൾ ഓഫാക്കിയ ഗ്രൂപ്പുകൾ മറച്ചവ എന്നതിന് കീഴിൽ ലിസ്റ്റ് ചെയ്യുന്നു.",
     "tag_item_editor_groups_hint_server": "എല്ലാവർക്കും ലഭിക്കുന്ന ലുക്കിൽ ഈ സ്വിച്ചുകൾ ഗ്രൂപ്പുകളെ സ്ഥാപിക്കുന്നു. ഉപയോക്താക്കൾക്ക് ഇപ്പോഴും സ്വന്തം ക്രമീകരണങ്ങളിൽ ഗ്രൂപ്പുകൾ മറയ്ക്കാം.",
-    "panel_media_tags_autosave": "മാറ്റങ്ങൾ സ്വയം സേവ് ആകുന്നു",
     "panel_media_tags_browse_presets": "പ്രീസെറ്റുകൾ കാണുക",
     "panel_media_tags_choose_badges": "ഏതെല്ലാം ബാഡ്ജുകൾ കാണിക്കണമെന്ന് തിരഞ്ഞെടുക്കുക",
     "panel_media_tags_preview_why": "ലുക്കുകൾ എങ്ങനെ തിരഞ്ഞെടുക്കുന്നു",
@@ -1820,5 +1817,6 @@
     "panel_settings_ui_request_updates": "അഭ്യർത്ഥന അപ്‌ഡേറ്റുകൾ കാണിക്കുക",
     "panel_settings_ui_request_updates_desc": "നിങ്ങളുടെ എത്ര അഭ്യർത്ഥനകൾ അംഗീകരിച്ചു, നിരസിച്ചു, അല്ലെങ്കിൽ ലഭ്യമായി എന്ന് അഭ്യർത്ഥനകൾ ടാബിൽ കാണിക്കുക, നിങ്ങൾ അത് തുറക്കുന്നതുവരെ.",
     "requests_updates_badge_label": "{count} അഭ്യർത്ഥന അപ്‌ഡേറ്റുകൾ",
-    "requests_updates_badge_label_one": "{count} അഭ്യർത്ഥന അപ്‌ഡേറ്റ്"
+    "requests_updates_badge_label_one": "{count} അഭ്യർത്ഥന അപ്‌ഡേറ്റ്",
+    "shortcut_TurnSubtitlesOff": "Turn Subtitles Off"
 }

@@ -928,8 +928,6 @@
     "panel_media_tags_tab_badges": "Odznaky stavu",
     "panel_media_tags_tab_rules": "Pravidlá a zámky",
     "panel_media_tags_tab_server_name": "{name} (len správca)",
-    "panel_media_tags_moved": "Mediálne tagy sa presunuli do vlastnej sekcie",
-    "panel_media_tags_moved_desc": "Rozloženia, skupiny tagov, odznaky stavu, pravidlá a farby sú teraz v sekcii Mediálne tagy.",
     "panel_media_tags_open_named": "Otvoriť {name} na stránke konfigurácie",
     "panel_media_tags_layout_desc": "Váš predvolený vzhľad. Čokoľvek v Pravidlách a zámkoch ho prebije.",
     "panel_media_tags_switches_title": "Rýchle prepínače",
@@ -1043,7 +1041,6 @@
     "tag_item_editor_hidden_groups_hint": "Tieto skupiny zostanú skryté, kým ich nezapnete v Mediálne tagy → Skupiny. Ich miesto tu zostáva zachované.",
     "tag_item_editor_groups_hint": "Vyberte, ktoré skupiny táto položka zobrazí a kde. Skupiny, ktoré ste vypli v Mediálnych tagoch, sú uvedené v časti Skryté.",
     "tag_item_editor_groups_hint_server": "Tieto prepínače umiestňujú skupiny vo vzhľade, ktorý dostane každý. Používatelia môžu skupiny stále skryť vo svojich nastaveniach.",
-    "panel_media_tags_autosave": "Zmeny sa ukladajú automaticky",
     "panel_media_tags_browse_presets": "Prezrieť predvoľby",
     "panel_media_tags_choose_badges": "Vyberte, ktoré odznaky sa zobrazia",
     "panel_media_tags_preview_why": "Ako sa vzhľady vyberajú",
@@ -1820,5 +1817,6 @@
     "panel_settings_ui_request_updates": "Zobraziť aktualizácie požiadaviek",
     "panel_settings_ui_request_updates_desc": "Zobrazí, koľko vašich požiadaviek bolo schválených, zamietnutých alebo sa stalo dostupnými na karte Požiadavky, kým ju neotvoríte.",
     "requests_updates_badge_label": "Aktualizácie požiadaviek: {count}",
-    "requests_updates_badge_label_one": "Aktualizácia požiadavky: {count}"
+    "requests_updates_badge_label_one": "Aktualizácia požiadavky: {count}",
+    "shortcut_TurnSubtitlesOff": "Turn Subtitles Off"
 }

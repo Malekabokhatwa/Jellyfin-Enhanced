@@ -928,8 +928,6 @@
     "panel_media_tags_tab_badges": "Статус значки",
     "panel_media_tags_tab_rules": "Правила и заключвания",
     "panel_media_tags_tab_server_name": "{name} (само за администратор)",
-    "panel_media_tags_moved": "Медийните етикети са преместени в отделен раздел",
-    "panel_media_tags_moved_desc": "Оформленията, групите етикети, статус значките, правилата и цветовете вече са в Медийни етикети.",
     "panel_media_tags_open_named": "Отваряне на {name} в страницата с настройки",
     "panel_media_tags_layout_desc": "Вашият външен вид по подразбиране. Всичко в Правила и заключвания има предимство пред него.",
     "panel_media_tags_switches_title": "Бързи превключватели",
@@ -1043,7 +1041,6 @@
     "tag_item_editor_hidden_groups_hint": "Тези групи остават скрити, докато не ги включите в Медийни етикети → Групи. Мястото им тук се запазва.",
     "tag_item_editor_groups_hint": "Изберете кои групи да показва този елемент и къде. Групите, които сте изключили в Медийни етикети, са изброени под Скрити.",
     "tag_item_editor_groups_hint_server": "Тези превключватели поставят групите в изгледа, който получават всички. Потребителите пак могат да скриват групи в собствените си настройки.",
-    "panel_media_tags_autosave": "Промените се запазват автоматично",
     "panel_media_tags_browse_presets": "Преглед на предварителните настройки",
     "panel_media_tags_choose_badges": "Изберете кои значки да се показват",
     "panel_media_tags_preview_why": "Как се избират изгледите",
@@ -1820,5 +1817,6 @@
     "panel_settings_ui_request_updates": "Показване на актуализациите на заявките",
     "panel_settings_ui_request_updates_desc": "Показва колко от вашите заявки са одобрени, отхвърлени или станали налични в раздела Заявки, докато не го отворите.",
     "requests_updates_badge_label": "Актуализации на заявки: {count}",
-    "requests_updates_badge_label_one": "Актуализация на заявка: {count}"
+    "requests_updates_badge_label_one": "Актуализация на заявка: {count}",
+    "shortcut_TurnSubtitlesOff": "Turn Subtitles Off"
 }

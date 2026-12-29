@@ -928,8 +928,6 @@
     "panel_media_tags_tab_badges": "Statusmerker",
     "panel_media_tags_tab_rules": "Regler og låser",
     "panel_media_tags_tab_server_name": "{name} (kun admin)",
-    "panel_media_tags_moved": "Medie-merkelapper har flyttet til en egen seksjon",
-    "panel_media_tags_moved_desc": "Layouter, merkelappgrupper, statusmerker, regler og farger finnes nå under Medie-merkelapper.",
     "panel_media_tags_open_named": "Åpne {name} på konfigurasjonssiden",
     "panel_media_tags_layout_desc": "Ditt standardutseende. Alt under Regler og låser går foran det.",
     "panel_media_tags_switches_title": "Hurtigbrytere",
@@ -1043,7 +1041,6 @@
     "tag_item_editor_hidden_groups_hint": "Disse gruppene forblir skjult til du slår dem på under Medie-merkelapper → Grupper. Plasseringen deres her beholdes.",
     "tag_item_editor_groups_hint": "Velg hvilke grupper dette elementet viser og hvor. Grupper du har slått av i Medie-merkelapper, står under Skjult.",
     "tag_item_editor_groups_hint_server": "Disse bryterne plasserer grupper i utseendet alle får. Brukere kan fortsatt skjule grupper i sine egne innstillinger.",
-    "panel_media_tags_autosave": "Endringer lagres automatisk",
     "panel_media_tags_browse_presets": "Bla gjennom forhåndsinnstillinger",
     "panel_media_tags_choose_badges": "Velg hvilke merker som vises",
     "panel_media_tags_preview_why": "Hvordan utseender velges",
@@ -1820,5 +1817,6 @@
     "panel_settings_ui_request_updates": "Vis forespørselsoppdateringer",
     "panel_settings_ui_request_updates_desc": "Viser hvor mange av forespørslene dine som ble godkjent, avslått eller ble tilgjengelige på Forespørsler-fanen, til du åpner den.",
     "requests_updates_badge_label": "{count} forespørselsoppdateringer",
-    "requests_updates_badge_label_one": "{count} forespørselsoppdatering"
+    "requests_updates_badge_label_one": "{count} forespørselsoppdatering",
+    "shortcut_TurnSubtitlesOff": "Turn Subtitles Off"
 }

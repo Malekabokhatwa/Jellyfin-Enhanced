@@ -928,8 +928,6 @@
     "panel_media_tags_tab_badges": "סמלי סטטוס",
     "panel_media_tags_tab_rules": "כללים ונעילות",
     "panel_media_tags_tab_server_name": "{name} (מנהלים בלבד)",
-    "panel_media_tags_moved": "תגי מדיה עברו למדור משלהם",
-    "panel_media_tags_moved_desc": "פריסות, קבוצות תגים, סמלי סטטוס, כללים וצבעים נמצאים כעת תחת תגי מדיה.",
     "panel_media_tags_open_named": "פתח את {name} בדף ההגדרות",
     "panel_media_tags_layout_desc": "המראה ברירת המחדל שלך. כל מה שב\"כללים ונעילות\" גובר עליו.",
     "panel_media_tags_switches_title": "מתגים מהירים",
@@ -1043,7 +1041,6 @@
     "tag_item_editor_hidden_groups_hint": "קבוצות אלה נשארות מוסתרות עד שתפעילו אותן ב-תגי מדיה ← קבוצות. מקומן כאן נשמר.",
     "tag_item_editor_groups_hint": "בחרו אילו קבוצות הפריט מציג והיכן. קבוצות שכיביתם בתגי מדיה מופיעות תחת מוסתרות.",
     "tag_item_editor_groups_hint_server": "מתגים אלה ממקמים קבוצות במראה שכולם מקבלים. משתמשים עדיין יכולים להסתיר קבוצות בהגדרות שלהם.",
-    "panel_media_tags_autosave": "שינויים נשמרים אוטומטית",
     "panel_media_tags_browse_presets": "עיין בתבניות",
     "panel_media_tags_choose_badges": "בחרו אילו סמלים יוצגו",
     "panel_media_tags_preview_why": "איך נבחרים מראות",
@@ -1820,5 +1817,6 @@
     "panel_settings_ui_request_updates": "הצג עדכוני בקשות",
     "panel_settings_ui_request_updates_desc": "הצג כמה מבקשותיך אושרו, נדחו או הפכו לזמינות בלשונית הבקשות, עד שתפתח אותה.",
     "requests_updates_badge_label": "{count} עדכוני בקשות",
-    "requests_updates_badge_label_one": "{count} עדכון בקשה"
+    "requests_updates_badge_label_one": "{count} עדכון בקשה",
+    "shortcut_TurnSubtitlesOff": "Turn Subtitles Off"
 }

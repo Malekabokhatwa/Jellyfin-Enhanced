@@ -928,8 +928,6 @@
     "panel_media_tags_tab_badges": "Selos de estado",
     "panel_media_tags_tab_rules": "Regras e bloqueios",
     "panel_media_tags_tab_server_name": "{name} (apenas admin)",
-    "panel_media_tags_moved": "As Tags de Multimédia mudaram para a sua própria secção",
-    "panel_media_tags_moved_desc": "As disposições, grupos de tags, selos de estado, regras e cores estão agora em Tags de Multimédia.",
     "panel_media_tags_open_named": "Abrir {name} na página de configuração",
     "panel_media_tags_layout_desc": "O seu aspeto predefinido. Tudo o que estiver em Regras e bloqueios tem prioridade sobre ele.",
     "panel_media_tags_switches_title": "Interruptores rápidos",
@@ -1043,7 +1041,6 @@
     "tag_item_editor_hidden_groups_hint": "Estes grupos permanecem ocultos até os ativar em Tags de Multimédia → Grupos. O seu lugar aqui é mantido.",
     "tag_item_editor_groups_hint": "Escolha que grupos este item mostra e onde. Os grupos que desativou em Tags de Multimédia estão listados em Ocultos.",
     "tag_item_editor_groups_hint_server": "Estes interruptores colocam os grupos no aspeto que todos recebem. Os utilizadores podem continuar a ocultar grupos nas suas próprias definições.",
-    "panel_media_tags_autosave": "As alterações são guardadas automaticamente",
     "panel_media_tags_browse_presets": "Explorar predefinições",
     "panel_media_tags_choose_badges": "Escolha que selos mostrar",
     "panel_media_tags_preview_why": "Como os aspetos são escolhidos",
@@ -1820,5 +1817,6 @@
     "panel_settings_ui_request_updates": "Mostrar atualizações de pedidos",
     "panel_settings_ui_request_updates_desc": "Mostra quantos dos seus pedidos foram aprovados, recusados ou ficaram disponíveis no separador Pedidos, até o abrir.",
     "requests_updates_badge_label": "{count} atualizações de pedidos",
-    "requests_updates_badge_label_one": "{count} atualização de pedido"
+    "requests_updates_badge_label_one": "{count} atualização de pedido",
+    "shortcut_TurnSubtitlesOff": "Turn Subtitles Off"
 }

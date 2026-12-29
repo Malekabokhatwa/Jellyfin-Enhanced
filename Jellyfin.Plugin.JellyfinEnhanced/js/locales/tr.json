@@ -928,8 +928,6 @@
     "panel_media_tags_tab_badges": "Durum rozetleri",
     "panel_media_tags_tab_rules": "Kurallar ve kilitler",
     "panel_media_tags_tab_server_name": "{name} (yalnızca yönetici)",
-    "panel_media_tags_moved": "Medya Etiketleri kendi bölümüne taşındı",
-    "panel_media_tags_moved_desc": "Düzenler, etiket grupları, durum rozetleri, kurallar ve renkler artık Medya Etiketleri altında.",
     "panel_media_tags_open_named": "{name} öğesini yapılandırma sayfasında aç",
     "panel_media_tags_layout_desc": "Varsayılan görünümünüz. Kurallar ve kilitler içindeki her şey bunun önüne geçer.",
     "panel_media_tags_switches_title": "Hızlı anahtarlar",
@@ -1043,7 +1041,6 @@
     "tag_item_editor_hidden_groups_hint": "Bu gruplar, Medya Etiketleri → Gruplar bölümünden açana kadar gizli kalır. Buradaki yerleri korunur.",
     "tag_item_editor_groups_hint": "Bu öğenin hangi grupları nerede göstereceğini seçin. Medya Etiketleri'nde kapattığınız gruplar Gizli altında listelenir.",
     "tag_item_editor_groups_hint_server": "Bu anahtarlar, herkesin aldığı görünümdeki grupların yerini belirler. Kullanıcılar yine de kendi ayarlarında grupları gizleyebilir.",
-    "panel_media_tags_autosave": "Değişiklikler otomatik kaydedilir",
     "panel_media_tags_browse_presets": "Hazır ayarlara göz at",
     "panel_media_tags_choose_badges": "Hangi rozetlerin gösterileceğini seçin",
     "panel_media_tags_preview_why": "Görünümler nasıl seçilir",
@@ -1820,5 +1817,6 @@
     "panel_settings_ui_request_updates": "İstek Güncellemelerini Göster",
     "panel_settings_ui_request_updates_desc": "İsteklerinizden kaçının onaylandığını, reddedildiğini veya kullanıma hazır hale geldiğini İstekler sekmesini açana kadar gösterir.",
     "requests_updates_badge_label": "{count} istek güncellemesi",
-    "requests_updates_badge_label_one": "{count} istek güncellemesi"
+    "requests_updates_badge_label_one": "{count} istek güncellemesi",
+    "shortcut_TurnSubtitlesOff": "Turn Subtitles Off"
 }

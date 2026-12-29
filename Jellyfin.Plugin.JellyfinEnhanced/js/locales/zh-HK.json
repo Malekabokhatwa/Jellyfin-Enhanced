@@ -928,8 +928,6 @@
     "panel_media_tags_tab_badges": "狀態徽章",
     "panel_media_tags_tab_rules": "規則與鎖定",
     "panel_media_tags_tab_server_name": "{name}（僅限管理員）",
-    "panel_media_tags_moved": "媒體標籤已移至獨立區段",
-    "panel_media_tags_moved_desc": "版面、標籤群組、狀態徽章、規則及顏色現已位於「媒體標籤」之下。",
     "panel_media_tags_open_named": "在設定頁面開啟 {name}",
     "panel_media_tags_layout_desc": "你的預設外觀。「規則與鎖定」中的設定會優先於此。",
     "panel_media_tags_switches_title": "快速開關",
@@ -1043,7 +1041,6 @@
     "tag_item_editor_hidden_groups_hint": "這些群組會保持隱藏，直至你在「媒體標籤 → 群組」中開啟。它們在此的位置會保留。",
     "tag_item_editor_groups_hint": "選擇此項目顯示哪些群組及其位置。你在「媒體標籤」中關閉的群組會列於「已隱藏」之下。",
     "tag_item_editor_groups_hint_server": "這些開關會決定所有人看到的外觀中各群組的位置。用戶仍可在自己的設定中隱藏群組。",
-    "panel_media_tags_autosave": "更改會自動儲存",
     "panel_media_tags_browse_presets": "瀏覽預設",
     "panel_media_tags_choose_badges": "選擇要顯示的徽章",
     "panel_media_tags_preview_why": "外觀的選擇方式",
@@ -1820,5 +1817,6 @@
     "panel_settings_ui_request_updates": "顯示請求更新",
     "panel_settings_ui_request_updates_desc": "在您開啟「請求」分頁前，顯示您的請求有多少已獲批准、被拒絕或已可供使用。",
     "requests_updates_badge_label": "{count} 項請求更新",
-    "requests_updates_badge_label_one": "{count} 項請求更新"
+    "requests_updates_badge_label_one": "{count} 項請求更新",
+    "shortcut_TurnSubtitlesOff": "Turn Subtitles Off"
 }

@@ -928,8 +928,6 @@
     "panel_media_tags_tab_badges": "Tilamerkit",
     "panel_media_tags_tab_rules": "Säännöt ja lukot",
     "panel_media_tags_tab_server_name": "{name} (vain ylläpitäjä)",
-    "panel_media_tags_moved": "Mediatunnisteet siirrettiin omaan osioonsa",
-    "panel_media_tags_moved_desc": "Asettelut, tunnisteryhmät, tilamerkit, säännöt ja värit löytyvät nyt Mediatunnisteet-osiosta.",
     "panel_media_tags_open_named": "Avaa {name} asetussivulla",
     "panel_media_tags_layout_desc": "Oletusulkoasusi. Säännöt ja lukot -kohdan asetukset ohittavat sen.",
     "panel_media_tags_switches_title": "Pikakytkimet",
@@ -1043,7 +1041,6 @@
     "tag_item_editor_hidden_groups_hint": "Nämä ryhmät pysyvät piilossa, kunnes otat ne käyttöön kohdassa Mediatunnisteet → Ryhmät. Niiden paikka säilyy tässä.",
     "tag_item_editor_groups_hint": "Valitse, mitkä ryhmät tämä nimike näyttää ja missä. Mediatunnisteissa pois päältä ottamasi ryhmät luetellaan kohdassa Piilotetut.",
     "tag_item_editor_groups_hint_server": "Nämä kytkimet sijoittavat ryhmät ulkoasuun, jonka kaikki saavat. Käyttäjät voivat silti piilottaa ryhmiä omissa asetuksissaan.",
-    "panel_media_tags_autosave": "Muutokset tallentuvat automaattisesti",
     "panel_media_tags_browse_presets": "Selaa esiasetuksia",
     "panel_media_tags_choose_badges": "Valitse, mitkä merkit näytetään",
     "panel_media_tags_preview_why": "Miten ulkoasut valitaan",
@@ -1820,5 +1817,6 @@
     "panel_settings_ui_request_updates": "Näytä pyyntöjen päivitykset",
     "panel_settings_ui_request_updates_desc": "Näytä, kuinka monta pyyntöäsi hyväksyttiin, hylättiin tai tuli saataville Pyynnöt-välilehdellä, kunnes avaat sen.",
     "requests_updates_badge_label": "{count} pyynnön päivitystä",
-    "requests_updates_badge_label_one": "{count} pyynnön päivitys"
+    "requests_updates_badge_label_one": "{count} pyynnön päivitys",
+    "shortcut_TurnSubtitlesOff": "Turn Subtitles Off"
 }

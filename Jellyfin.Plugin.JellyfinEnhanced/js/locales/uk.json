@@ -928,8 +928,6 @@
     "panel_media_tags_tab_badges": "Значки статусу",
     "panel_media_tags_tab_rules": "Правила та блокування",
     "panel_media_tags_tab_server_name": "{name} (лише для адміністратора)",
-    "panel_media_tags_moved": "Медіатеги перенесено в окремий розділ",
-    "panel_media_tags_moved_desc": "Макети, групи тегів, значки статусу, правила та кольори тепер у розділі Медіатеги.",
     "panel_media_tags_open_named": "Відкрити {name} на сторінці конфігурації",
     "panel_media_tags_layout_desc": "Ваш типовий вигляд. Усе в розділі «Правила та блокування» має над ним пріоритет.",
     "panel_media_tags_switches_title": "Швидкі перемикачі",
@@ -1043,7 +1041,6 @@
     "tag_item_editor_hidden_groups_hint": "Ці групи лишаються прихованими, доки ви не ввімкнете їх у Медіатеги → Групи. Їхнє місце тут зберігається.",
     "tag_item_editor_groups_hint": "Виберіть, які групи показує цей елемент і де. Групи, які ви вимкнули в Медіатегах, перелічені в розділі «Приховано».",
     "tag_item_editor_groups_hint_server": "Ці перемикачі розміщують групи у вигляді, який отримують усі. Користувачі все ще можуть приховувати групи у власних налаштуваннях.",
-    "panel_media_tags_autosave": "Зміни зберігаються автоматично",
     "panel_media_tags_browse_presets": "Переглянути пресети",
     "panel_media_tags_choose_badges": "Виберіть, які значки показувати",
     "panel_media_tags_preview_why": "Як обираються вигляди",
@@ -1820,5 +1817,6 @@
     "panel_settings_ui_request_updates": "Показувати оновлення запитів",
     "panel_settings_ui_request_updates_desc": "Показувати, скільки ваших запитів схвалено, відхилено або стали доступними на вкладці «Запити», доки ви її не відкриєте.",
     "requests_updates_badge_label": "{count} оновлень запитів",
-    "requests_updates_badge_label_one": "{count} оновлення запиту"
+    "requests_updates_badge_label_one": "{count} оновлення запиту",
+    "shortcut_TurnSubtitlesOff": "Turn Subtitles Off"
 }

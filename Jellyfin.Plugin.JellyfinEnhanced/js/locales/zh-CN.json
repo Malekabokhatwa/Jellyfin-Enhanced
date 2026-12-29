@@ -928,8 +928,6 @@
     "panel_media_tags_tab_badges": "状态徽章",
     "panel_media_tags_tab_rules": "规则与锁定",
     "panel_media_tags_tab_server_name": "{name}(仅管理员)",
-    "panel_media_tags_moved": "媒体标签已移至独立分区",
-    "panel_media_tags_moved_desc": "布局、标签分组、状态徽章、规则和颜色现在位于媒体标签下。",
     "panel_media_tags_open_named": "在配置页面中打开 {name}",
     "panel_media_tags_layout_desc": "你的默认外观。规则与锁定中的设置优先于它。",
     "panel_media_tags_switches_title": "快捷开关",
@@ -1043,7 +1041,6 @@
     "tag_item_editor_hidden_groups_hint": "这些分组保持隐藏,直到你在媒体标签 → 分组中将其开启。它们在此处的位置会保留。",
     "tag_item_editor_groups_hint": "选择此项目显示哪些分组及其位置。你在媒体标签中关闭的分组列在已隐藏下。",
     "tag_item_editor_groups_hint_server": "这些开关决定分组在所有人看到的外观中的位置。用户仍可在自己的设置中隐藏分组。",
-    "panel_media_tags_autosave": "更改自动保存",
     "panel_media_tags_browse_presets": "浏览预设",
     "panel_media_tags_choose_badges": "选择要显示的徽章",
     "panel_media_tags_preview_why": "外观是如何选定的",
@@ -1820,5 +1817,6 @@
     "panel_settings_ui_request_updates": "显示请求更新",
     "panel_settings_ui_request_updates_desc": "在您打开“请求”标签页之前，显示您的请求中有多少已获批准、被拒绝或已可用。",
     "requests_updates_badge_label": "{count} 项请求更新",
-    "requests_updates_badge_label_one": "{count} 项请求更新"
+    "requests_updates_badge_label_one": "{count} 项请求更新",
+    "shortcut_TurnSubtitlesOff": "Turn Subtitles Off"
 }

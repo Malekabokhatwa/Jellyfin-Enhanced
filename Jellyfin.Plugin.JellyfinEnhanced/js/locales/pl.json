@@ -928,8 +928,6 @@
     "panel_media_tags_tab_badges": "Plakietki statusu",
     "panel_media_tags_tab_rules": "Reguły i blokady",
     "panel_media_tags_tab_server_name": "{name} (tylko admin)",
-    "panel_media_tags_moved": "Tagi multimediów przeniesiono do osobnej sekcji",
-    "panel_media_tags_moved_desc": "Układy, grupy tagów, plakietki statusu, reguły i kolory znajdują się teraz w sekcji Tagi multimediów.",
     "panel_media_tags_open_named": "Otwórz {name} na stronie konfiguracji",
     "panel_media_tags_layout_desc": "Twój domyślny wygląd. Wszystko z sekcji Reguły i blokady ma nad nim pierwszeństwo.",
     "panel_media_tags_switches_title": "Szybkie przełączniki",
@@ -1043,7 +1041,6 @@
     "tag_item_editor_hidden_groups_hint": "Te grupy pozostają ukryte, dopóki nie włączysz ich w Tagach multimediów → Grupy. Ich miejsce tutaj jest zachowane.",
     "tag_item_editor_groups_hint": "Wybierz, które grupy ten element pokazuje i gdzie. Grupy wyłączone w Tagach multimediów są wymienione w sekcji Ukryte.",
     "tag_item_editor_groups_hint_server": "Te przełączniki rozmieszczają grupy w wyglądzie, który dostają wszyscy. Użytkownicy nadal mogą ukrywać grupy w swoich ustawieniach.",
-    "panel_media_tags_autosave": "Zmiany zapisują się automatycznie",
     "panel_media_tags_browse_presets": "Przeglądaj presety",
     "panel_media_tags_choose_badges": "Wybierz, które plakietki pokazywać",
     "panel_media_tags_preview_why": "Jak wybierane są wyglądy",
@@ -1820,5 +1817,6 @@
     "panel_settings_ui_request_updates": "Pokaż aktualizacje żądań",
     "panel_settings_ui_request_updates_desc": "Pokazuje, ile twoich żądań zostało zatwierdzonych, odrzuconych lub stało się dostępnych na karcie Żądania, dopóki jej nie otworzysz.",
     "requests_updates_badge_label": "{count} aktualizacji żądań",
-    "requests_updates_badge_label_one": "{count} aktualizacja żądania"
+    "requests_updates_badge_label_one": "{count} aktualizacja żądania",
+    "shortcut_TurnSubtitlesOff": "Turn Subtitles Off"
 }

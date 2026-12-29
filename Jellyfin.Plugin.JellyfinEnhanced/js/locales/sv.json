@@ -753,7 +753,7 @@
     "language_tags_partial_tooltip": "inte på alla avsnitt",
     "panel_settings_ui_native_poster_tags_desc": "Rita in dina taggar i affischbilderna för inbyggda appar som Android TV, som annars inte kan visa dem, utifrån dina taggval, statusmärken, layouten Hörn eller Band och gruppordning. Bildtext, Sammanfattning och Minimal använder Hörn. Webbklienter behåller de vanliga överlagren. Öppna biblioteket igen eller starta om TV-appen för att se en ändring.",
     "toast_native_poster_tags_saved": "{{icon:tag}} Inställningen för inbyggda affischer sparad. Öppna biblioteket igen eller starta om din tv-app för att uppdatera dess affischer.",
-    "panel_settings_ui_native_poster_tags": "Visa taggar i inbyggda klienter (experimentell)",
+    "panel_settings_ui_native_poster_tags": "Visa taggar i inbyggda klienter",
     "catchup_title": "Ikapp",
     "catchup_tab_movies": "Filmer",
     "catchup_tab_shows": "Serier",
@@ -928,8 +928,6 @@
     "panel_media_tags_tab_badges": "Statusmärken",
     "panel_media_tags_tab_rules": "Regler och lås",
     "panel_media_tags_tab_server_name": "{name} (endast admin)",
-    "panel_media_tags_moved": "Mediataggar har flyttats till en egen sektion",
-    "panel_media_tags_moved_desc": "Layouter, taggrupper, statusmärken, regler och färger finns nu under Mediataggar.",
     "panel_media_tags_open_named": "Öppna {name} på konfigurationssidan",
     "panel_media_tags_layout_desc": "Ditt standardutseende. Allt under Regler och lås går före det.",
     "panel_media_tags_switches_title": "Snabbreglage",
@@ -1043,7 +1041,6 @@
     "tag_item_editor_hidden_groups_hint": "Dessa grupper förblir dolda tills du aktiverar dem under Mediataggar → Grupper. Deras plats här bevaras.",
     "tag_item_editor_groups_hint": "Välj vilka grupper det här objektet visar och var. Grupper du stängt av under Mediataggar listas under Dolda.",
     "tag_item_editor_groups_hint_server": "Dessa reglage placerar grupper i utseendet som alla får. Användare kan fortfarande dölja grupper i sina egna inställningar.",
-    "panel_media_tags_autosave": "Ändringar sparas automatiskt",
     "panel_media_tags_browse_presets": "Bläddra bland förval",
     "panel_media_tags_choose_badges": "Välj vilka märken som visas",
     "panel_media_tags_preview_why": "Hur utseenden väljs",
@@ -1820,5 +1817,6 @@
     "panel_settings_ui_request_updates": "Visa uppdateringar för förfrågningar",
     "panel_settings_ui_request_updates_desc": "Visa hur många av dina förfrågningar som godkändes, nekades eller blev tillgängliga på fliken Förfrågningar, tills du öppnar den.",
     "requests_updates_badge_label": "{count} uppdateringar av förfrågningar",
-    "requests_updates_badge_label_one": "{count} uppdatering av förfrågan"
+    "requests_updates_badge_label_one": "{count} uppdatering av förfrågan",
+    "shortcut_TurnSubtitlesOff": "Stäng av undertexter"
 }

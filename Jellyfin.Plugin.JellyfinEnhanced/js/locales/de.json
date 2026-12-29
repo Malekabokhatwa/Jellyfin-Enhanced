@@ -928,8 +928,6 @@
     "panel_media_tags_tab_badges": "Status-Badges",
     "panel_media_tags_tab_rules": "Regeln & Sperren",
     "panel_media_tags_tab_server_name": "{name} (nur Admin)",
-    "panel_media_tags_moved": "Media Tags hat jetzt einen eigenen Bereich",
-    "panel_media_tags_moved_desc": "Layouts, Tag-Gruppen, Status-Badges, Regeln und Farben findest du jetzt unter Media Tags.",
     "panel_media_tags_open_named": "{name} auf der Konfigurationsseite öffnen",
     "panel_media_tags_layout_desc": "Dein Standard-Look. Alles unter „Regeln & Sperren“ hat Vorrang.",
     "panel_media_tags_switches_title": "Schnellschalter",
@@ -1043,7 +1041,6 @@
     "tag_item_editor_hidden_groups_hint": "Diese Gruppen bleiben ausgeblendet, bis du sie unter Media Tags → Gruppen einschaltest. Ihr Platz hier bleibt erhalten.",
     "tag_item_editor_groups_hint": "Wähle, welche Gruppen dieses Element zeigt und wo. Gruppen, die du in Media Tags ausgeschaltet hast, stehen unter „Ausgeblendet“.",
     "tag_item_editor_groups_hint_server": "Diese Schalter platzieren Gruppen im Look, den alle bekommen. Benutzer können Gruppen in ihren eigenen Einstellungen weiterhin ausblenden.",
-    "panel_media_tags_autosave": "Änderungen werden automatisch gespeichert",
     "panel_media_tags_browse_presets": "Voreinstellungen durchsuchen",
     "panel_media_tags_choose_badges": "Wähle, welche Badges angezeigt werden",
     "panel_media_tags_preview_why": "Wie Looks ausgewählt werden",
@@ -1820,5 +1817,6 @@
     "panel_settings_ui_request_updates": "Anfrage-Updates anzeigen",
     "panel_settings_ui_request_updates_desc": "Zeigt an, wie viele deiner Anfragen genehmigt, abgelehnt oder verfügbar wurden, im Tab Anfragen, bis du ihn öffnest.",
     "requests_updates_badge_label": "{count} Anfrage-Updates",
-    "requests_updates_badge_label_one": "{count} Anfrage-Update"
+    "requests_updates_badge_label_one": "{count} Anfrage-Update",
+    "shortcut_TurnSubtitlesOff": "Turn Subtitles Off"
 }
